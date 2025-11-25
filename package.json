@@ -1,0 +1,15 @@
+{
+  "name": "llm-gateway",
+  "version": "1.0.0",
+  "description": "Unified LLM Gateway for standardized model access with rate limiting, safety controls, and usage tracking",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "ts-node-dev src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest"
+  },
+  "keywords": ["llm", "gateway", "ai", "bedrock", "openai"],
+  "author": "",
+  "license": "ISC"
+}
